@@ -5,20 +5,20 @@
 class Hoop < Formula
   desc "Hoop allows acessing any infra-structure resource easily and secure."
   homepage "https://github.com/hoophq/hoop"
-  version "1.376.2"
+  version "1.376.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://releases.hoop.dev/release/1.376.2/hoop_1.376.2_Darwin_amd64.tar.gz"
-      sha256 "092c27e1e9a42ad338ad1118c42807408379272ab27d6c0a56981a8c01bd938e"
+      url "https://releases.hoop.dev/release/1.376.0/hoop_1.376.0_Darwin_amd64.tar.gz"
+      sha256 "0dc2c61fbc863e9d40db5186e14c21ce9aa2767903a91b26a0e7a49082e91b16"
 
       def install
         bin.install "hoop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://releases.hoop.dev/release/1.376.2/hoop_1.376.2_Darwin_arm64.tar.gz"
-      sha256 "6a6ec4a11270689e554c304227b6878c9578305bfa326f36a2180f22c34dc19c"
+      url "https://releases.hoop.dev/release/1.376.0/hoop_1.376.0_Darwin_arm64.tar.gz"
+      sha256 "d16dc7ab9b2c8377aaafd8ccb31ce5f191b1ccc361953c9c2141f577a95233eb"
 
       def install
         bin.install "hoop"
@@ -28,16 +28,16 @@ class Hoop < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://releases.hoop.dev/release/1.376.2/hoop_1.376.2_Linux_arm64.tar.gz"
-      sha256 "4fa84c43d57adbc95fbd9cdd3294f9eb74b27b52a488c2b67dd2ab87c05607ac"
+      url "https://releases.hoop.dev/release/1.376.0/hoop_1.376.0_Linux_arm64.tar.gz"
+      sha256 "5af567fee3cdc88551c7e384d9b55d009f3ae4bafed136e1d9fbda62c6f8d092"
 
       def install
         bin.install "hoop"
       end
     end
     if Hardware::CPU.intel?
-      url "https://releases.hoop.dev/release/1.376.2/hoop_1.376.2_Linux_amd64.tar.gz"
-      sha256 "0a08207b9d73ad5bbce31447fa241d4bae2ee68e3c27408ca863eaab42ffea60"
+      url "https://releases.hoop.dev/release/1.376.0/hoop_1.376.0_Linux_amd64.tar.gz"
+      sha256 "6fc00a01fde7b8ff91c3b723a4f96c4e3c49c63ecb88bc6cd520580ead9ceb6c"
 
       def install
         bin.install "hoop"
